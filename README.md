@@ -9,8 +9,11 @@ Features:
 - Customizable toggle hotkey (default: `F8`)
 - Close the script via X button in the HUD
 
-Install Instructions:
-1. Install Python (https://apps.microsoft.com/detail/9pnrbtzxmb4z?hl=en-US&gl)
-2. Open cmd
-3. Run this "pip install pynput"
-4. Open the Michael-Automatic.py file.
+## Install Instructions
+1. **Install Python:** Download it from the [Microsoft Store](https://microsoft.com) or [python.org](https://python.org) *(if using python.org, check **"Add Python to PATH"** during setup)*.
+2. **Download the script:** Click `Michael-Automatic.py` above, then click the **Download raw file** button in the top-right corner.
+3. **Install `pynput`:** Open Command Prompt (`cmd`) and run:
+   ```bash
+   pip install pynput
+   ```
+4. **Run it:** Double-click `Michael-Automatic.py` to launch the overlay.
