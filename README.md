@@ -10,6 +10,7 @@ Features:
 - Close the script via X button in the HUD
 
 Install Instructions:
-1. Open cmd
-2. Run this "pip install pynput"
-3. Open the Michael-Automatic.py file.
+1. Install Python (https://apps.microsoft.com/detail/9pnrbtzxmb4z?hl=en-US&gl)
+2. Open cmd
+3. Run this "pip install pynput"
+4. Open the Michael-Automatic.py file.
