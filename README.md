@@ -1,6 +1,5 @@
 # michael-automatic
-Read the README for how to install. Make any Semi-Auto weapon in ANY game Automatic. When you 
-Read the Install Instructions for how to install. 
+Read the Install Instructions for how to install. Make any Semi-Auto weapon in ANY game Automatic. When you 
 Make any Semi-Auto weapon in ANY game Automatic. When you hold Left Mouse Button, the script will spam click Left Mouse Button.
 
 Features:
